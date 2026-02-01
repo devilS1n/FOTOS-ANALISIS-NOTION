@@ -1,0 +1,9 @@
+# Credenciales - NUNCA subir
+.env
+
+# Fotos originales (pesan mucho para Git)
+FOTOS ANALISIS/
+
+# Archivos temporales
+__pycache__/
+*.pyc
