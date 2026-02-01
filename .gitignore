@@ -4,6 +4,12 @@
 # Fotos originales (pesan mucho para Git)
 FOTOS ANALISIS/
 
+# Recortes (imagenes hosteadas en Imgur)
+recortes/
+
+# Claude Code
+.claude/
+
 # Archivos temporales
 __pycache__/
 *.pyc
